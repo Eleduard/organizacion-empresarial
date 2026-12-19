@@ -1,3 +1,3 @@
 # organizacion-empresarial
-Tutorial de Github
+Tutorial de GitHub
 Esta línea se agregó en Nueva rama
